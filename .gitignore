@@ -1,1 +1,6 @@
 lol
+
+*.dll
+*.obj
+*.lib
+*.exp
