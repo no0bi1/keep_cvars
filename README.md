@@ -73,6 +73,9 @@ cl /O1 /GS- /LD keep_cvars.c /link /NODEFAULTLIB kernel32.lib /ENTRY:DllMain /MA
 
 ## Install
 
+Download `keep_cvars.dll` from the Releases page (built by GitHub Actions):
+https://github.com/no0bi1/keep_cvars/releases/latest/download/keep_cvars.dll
+
 Copy `keep_cvars.dll` next to the other mods and add `keep_cvars.dll` to
 `dlls.txt` (any position; it touches only the Config.wtf writer, which no
 other listed mod patches).
